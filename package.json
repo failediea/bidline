@@ -1,0 +1,22 @@
+{
+  "name": "bidline",
+  "version": "1.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test quote.test.js",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./",
+    "glasses": "vite build --mode glasses --base=./"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16",
+    "@evenrealities/evenhub-cli": "^0.2.0",
+    "@evenrealities/evenhub-simulator": "^0.9.5",
+    "vite": "^8.3.8"
+  },
+  "type": "module"
+}
