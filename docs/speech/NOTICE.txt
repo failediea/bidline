@@ -1,0 +1,5 @@
+Speech recognition uses vosk-browser by Ciarán O’Reilly and Vosk by Alpha Cephei.
+The bundled English model is vosk-model-small-en-us-0.15, distributed under Apache License 2.0. The model was repackaged without changing weights.
+Upstream model and license listing: https://alphacephei.com/vosk/models
+Original archive: https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+Browser runtime: https://github.com/ccoreilly/vosk-browser

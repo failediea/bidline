@@ -1,4 +1,5 @@
-const markets = new Set(['ETH-USD', 'BTC-USD', 'SOL-USD']);
+import names from './markets.json' with {type:'json'};
+const markets = new Set(Object.keys(names).map(symbol=>symbol+'-USD'));
 const cache = new Map();
 
 async function fetchBook(market) {
@@ -41,3 +42,4 @@ export default {
     configurePreviewServer(server) { server.middlewares.use(relay); }
   }]
 };
+
